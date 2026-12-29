@@ -1,0 +1,6 @@
+{
+  "name": "بطاقة تنفيذ برنامج نشاط طلابي",
+  "description": "منصة تصميم وتصدير بطاقة تنفيذ برنامج نشاط طلابي الرسمية لوزارة التعليم بصفحتين مع حفظ البيانات الدائمة وإدراج شواهد الصور وتصدير PDF والمشاركة عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

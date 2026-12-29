@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#134E4A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#32B87A" />
+      <stop offset="55%" stop-color="#208F8B" />
+      <stop offset="100%" stop-color="#3E738E" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Official card sheet inside safe zone -->
+  <rect x="116" y="84" width="280" height="344" rx="28" fill="#F8FAFB" />
+  <!-- Top card banner -->
+  <rect x="144" y="136" width="224" height="36" rx="8" fill="#C5DCE6" />
+  <!-- Form rows -->
+  <rect x="144" y="188" width="136" height="18" rx="6" fill="#E2E8F0" />
+  <rect x="292" y="188" width="76" height="18" rx="6" fill="#C5DCE6" />
+  <rect x="144" y="218" width="136" height="18" rx="6" fill="#E2E8F0" />
+  <rect x="292" y="218" width="76" height="18" rx="6" fill="#C5DCE6" />
+  <!-- 2x2 evidence photo squares -->
+  <rect x="144" y="254" width="104" height="58" rx="10" fill="#12A160" />
+  <rect x="264" y="254" width="104" height="58" rx="10" fill="#12A160" />
+  <rect x="144" y="324" width="104" height="58" rx="10" fill="#12A160" opacity="0.88" />
+  <rect x="264" y="324" width="104" height="58" rx="10" fill="#12A160" opacity="0.88" />
+  <!-- Bottom MOE accent bar -->
+  <rect x="144" y="398" width="224" height="14" rx="7" fill="url(#accent)" />
+  <!-- Top emerald dot wave emblem -->
+  <circle cx="216" cy="110" r="6" fill="#1A7B8E" />
+  <circle cx="236" cy="115" r="6" fill="#15938A" />
+  <circle cx="256" cy="119" r="6" fill="#1EAF79" />
+  <circle cx="276" cy="115" r="6" fill="#2ABF6C" />
+  <circle cx="296" cy="110" r="6" fill="#37CA64" />
+</svg>
